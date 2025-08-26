@@ -1,0 +1,6 @@
+echo version: 2 > dependabot.yml
+echo updates: >> dependabot.yml
+echo "  - package-ecosystem: \"npm\"" >> dependabot.yml
+echo "    directory: \"/\"" >> dependabot.yml
+echo "    schedule:" >> dependabot.yml
+echo "      interval: \"daily\"" >> dependabot.yml
